@@ -1,4 +1,4 @@
-import React from 'react'
+```import React from 'react'
 import { Text } from 'react-native'
 import { StackNavigator, DrawerNavigator } from 'react-navigation'
 import LoginScreen from '../Containers/LoginScreen'
@@ -62,4 +62,4 @@ const PrimaryNav = StackNavigator({
   initialRouteName: 'UserDrawer'
 })
 
-export default PrimaryNav
+export default PrimaryNav```
