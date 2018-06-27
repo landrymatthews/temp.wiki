@@ -17,7 +17,7 @@ const adminDrawer= DrawerNavigator({
 })
 
 const adminWrapper = StackNavigator({
-  DrawerStack: { screen: DrawerStack }
+  AdminDrawer: { screen: adminDrawer }
 }, {
   headerMode: 'float',
   navigationOptions: ({navigation}) => ({
@@ -30,7 +30,7 @@ const adminWrapper = StackNavigator({
 // login stack
 const userDrawer = DrawerNavigator({
   loginScreen: { screen: LoginScreen },
-  signupScreen: { screen: SignupScreen },
+  InventoryList: { screen: InventoryList },
   forgottenPasswordScreen: { screen: ForgottenPasswordScreen, navigationOptions: { title: 'Forgot Password' } }
 }, {
   headerMode: 'float',
@@ -41,7 +41,7 @@ const userDrawer = DrawerNavigator({
 })
 
 const userWrapper = StackNavigator({
-  UserStack: { screen: UserStack }
+  UserDrawer: { screen: UserDrawer }
 }, {
   headerMode: 'float',
   navigationOptions: ({navigation}) => ({
