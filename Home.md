@@ -53,8 +53,8 @@ const userWrapper = StackNavigator({
 
 // Manifest of possible screens
 const PrimaryNav = StackNavigator({
-  AdminDrawer: { screen: adminDrawer },
-  UserDrawer: { screen: userDrawer }
+  AdminDrawer: { screen: adminWrapper},
+  UserDrawer: { screen: userWrapper }
 }, {
   // Default config for all screens
   headerMode: 'none',
